@@ -1,0 +1,281 @@
+Välkommen till RECON script för att kontrollera en Linux-miljö
+
+=== SYSTEMINFO ===
+Linux kali 6.16.8+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.16.8-1kali1 (2025-09-24) x86_64 GNU/Linux
+
+=== OS-RELEASE ===
+PRETTY_NAME="Kali GNU/Linux Rolling"
+NAME="Kali GNU/Linux"
+VERSION_ID="2025.3"
+VERSION="2025.3"
+VERSION_CODENAME=kali-rolling
+ID=kali
+ID_LIKE=debian
+HOME_URL="https://www.kali.org/"
+SUPPORT_URL="https://forums.kali.org/"
+BUG_REPORT_URL="https://bugs.kali.org/"
+ANSI_COLOR="1;31"
+
+=== AKTUELL ANVÄNDARE ===
+arvid
+uid=1000(arvid) gid=1000(arvid) groups=1000(arvid),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),101(netdev),103(scanner),116(bluetooth),121(lpadmin),124(wireshark),132(vboxsf),133(kaboxer)
+
+=== ANVÄNDARE MED SHELL ===
+root:x:0:0:root:/root:/usr/bin/zsh
+postgres:x:114:118:PostgreSQL administrator:/var/lib/postgresql:/bin/bash
+arvid:x:1000:1000:Arvid Jonsson,,,:/home/arvid:/usr/bin/zsh
+
+=== GRUPPER ===
+root:x:0:
+daemon:x:1:
+bin:x:2:
+sys:x:3:
+adm:x:4:arvid
+tty:x:5:
+disk:x:6:
+lp:x:7:
+mail:x:8:
+news:x:9:
+uucp:x:10:
+man:x:12:
+proxy:x:13:
+kmem:x:15:
+dialout:x:20:arvid
+fax:x:21:
+voice:x:22:
+cdrom:x:24:arvid
+floppy:x:25:arvid
+tape:x:26:
+sudo:x:27:arvid
+audio:x:29:arvid
+dip:x:30:arvid
+www-data:x:33:
+backup:x:34:
+operator:x:37:
+list:x:38:
+irc:x:39:
+src:x:40:
+shadow:x:42:
+utmp:x:43:
+video:x:44:arvid
+sasl:x:45:
+plugdev:x:46:arvid
+staff:x:50:
+games:x:60:
+users:x:100:arvid
+nogroup:x:65534:
+systemd-journal:x:999:
+systemd-network:x:998:
+crontab:x:997:
+input:x:996:
+sgx:x:995:
+clock:x:994:
+kvm:x:993:
+render:x:992:
+netdev:x:101:arvid
+mysql:x:102:
+scanner:x:103:saned,arvid
+tss:x:104:
+systemd-timesync:x:991:
+kismet:x:105:
+_gophish:x:106:
+messagebus:x:990:
+tcpdump:x:107:
+_ssh:x:108:
+ssl-cert:x:109:postgres
+redis:x:110:_gvm
+i2c:x:111:
+plocate:x:112:
+mosquitto:x:113:
+redsocks:x:114:
+stunnel4:x:989:stunnel4
+Debian-snmp:x:115:
+bluetooth:x:116:arvid
+sslh:x:117:
+postgres:x:118:
+avahi:x:119:
+_gvm:x:120:
+lpadmin:x:121:arvid
+sambashare:x:988:
+nm-openvpn:x:122:
+inetsim:x:123:
+wireshark:x:124:arvid
+winbindd_priv:x:987:
+pipewire:x:986:
+nm-openconnect:x:125:
+geoclue:x:126:
+lightdm:x:127:
+saned:x:128:
+polkitd:x:985:
+rtkit:x:129:
+colord:x:130:
+kali-trusted:x:131:
+arvid:x:1000:
+vboxsf:x:132:arvid
+kaboxer:x:133:arvid
+
+=== SUDO-RÄTTIGHETER ===
+Matching Defaults entries for arvid on kali:
+    env_reset, mail_badpass,
+    secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin,
+    use_pty
+
+User arvid may run the following commands on kali:
+    (ALL : ALL) ALL
+
+=== NÄTVERK ===
+    inet 127.0.0.1/8 scope host lo
+    inet6 ::1/128 scope host noprefixroute 
+    inet 10.0.2.15/24 brd 10.0.2.255 scope global dynamic noprefixroute eth0
+    inet6 fd17:625c:f037:2:3f64:7516:62b2:a255/64 scope global temporary dynamic 
+    inet6 fd17:625c:f037:2:a00:27ff:fec3:b248/64 scope global dynamic mngtmpaddr noprefixroute 
+    inet6 fe80::a00:27ff:fec3:b248/64 scope link noprefixroute 
+default via 10.0.2.2 dev eth0 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev eth0 proto kernel scope link src 10.0.2.15 metric 100 
+Netid State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+
+=== AKTIVA PROCESSER ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+arvid      48294  200  0.0   9552  4356 pts/0    R+   10:43   0:00 ps aux --sort=-%cpu
+root         791  6.0  1.5 408832 125756 tty7    Ssl+ 09:06   5:48 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+arvid       1151  1.1  1.6 1485408 130316 ?      Sl   09:07   1:06 xfwm4
+arvid       1073  1.1  0.0 215396  3340 ?        Sl   09:07   1:05 /usr/bin/VBoxClient --draganddrop
+arvid       1221  0.9  0.3 272680 29124 ?        Sl   09:07   0:57 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libgenmon.so 15 27262990 genmon Generic Monitor Show output of a command.
+arvid       1219  0.9  0.9 325216 77460 ?        Sl   09:07   0:55 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libcpugraph.so 13 27262988 cpugraph CPU Graph Graphical representation of the CPU load
+arvid       1597  0.7  0.7 803104 64860 ?        Sl   09:07   0:42 /usr/bin/qterminal
+root       47529  0.6  0.0      0     0 ?        I    10:42   0:00 [kworker/3:0-ata_sff]
+arvid       1635  0.4  0.0  10788  6756 pts/0    Ss   09:07   0:27 /usr/bin/zsh
+
+=== FILSYSTEM & RÄTTIGHETER ===
+/usr/sbin/mount.nfs
+/usr/sbin/mount.cifs
+/usr/sbin/pppd
+/usr/bin/ntfs-3g
+/usr/bin/sudo
+/usr/bin/mount
+/usr/bin/fusermount3
+/usr/bin/chsh
+/usr/bin/rsh-redone-rlogin
+/usr/bin/su
+/usr/bin/kismet_cap_ti_cc_2531
+/usr/bin/kismet_cap_nxp_kw41z
+/usr/bin/kismet_cap_hak5_wifi_coconut
+/usr/bin/passwd
+/usr/bin/rsh-redone-rsh
+/usr/bin/kismet_cap_nrf_52840
+/usr/bin/chfn
+/usr/bin/kismet_cap_ti_cc_2540
+/usr/bin/kismet_cap_nrf_51822
+/usr/bin/kismet_cap_nrf_mousejack
+/usr/bin/pkexec
+/usr/bin/kismet_cap_linux_bluetooth
+/usr/bin/kismet_cap_linux_wifi
+/usr/bin/umount
+/usr/bin/newgrp
+/usr/bin/kismet_cap_rz_killerbee
+/usr/bin/kismet_cap_ubertooth_one
+/usr/bin/gpasswd
+/usr/lib/openssh/ssh-keysign
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/chromium/chrome-sandbox
+/usr/lib/polkit-1/polkit-agent-helper-1
+/usr/lib/xorg/Xorg.wrap
+--- Writable directories ---
+/proc/48305/task/48305/fd
+/proc/48305/fd
+/proc/48305/map_files
+/tmp
+/tmp/ssh-WYoPaXYOgWQd
+/tmp/.font-unix
+/tmp/.XIM-unix
+/tmp/.ICE-unix
+/tmp/.X11-unix
+/dev/mqueue
+
+=== INSTALLERADE PAKET (kort lista) ===
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name                                   Version                                  Architecture Description
++++-======================================-========================================-============-==================================================================================
+ii  7zip                                   25.01+dfsg-3                             amd64        7-Zip file archiver with a high compression ratio
+ii  accountsservice                        23.13.9-8                                amd64        query and manipulate user account information
+ii  acl                                    2.3.2-2+b1                               amd64        access control list - utilities
+ii  adduser                                3.153                                    all          add and remove users and groups
+ii  adwaita-icon-theme                     49.0-1                                   all          default icon theme of GNOME
+ii  aircrack-ng                            1:1.7+git20230807.4bf83f1a-2+b1          amd64        wireless WEP/WPA cracking utilities
+ii  alsa-topology-conf                     1.2.5.1-3                                all          ALSA topology configuration files
+ii  alsa-ucm-conf                          1.2.14-1                                 all          ALSA Use Case Manager configuration files
+ii  amass                                  5.0.1-0kali2                             amd64        In-depth DNS Enumeration and Network Mapping
+ii  amass-common                           4.2.0-0kali1                             all          In-depth DNS Enumeration and Network Mapping
+ii  amd64-microcode                        3.20250311.1                             amd64        Platform firmware and microcode for AMD CPUs and SoCs
+ii  apache2                                2.4.65-3+b1                              amd64        Apache HTTP Server
+ii  apache2-bin                            2.4.65-3+b1                              amd64        Apache HTTP Server (modules and other binary files)
+ii  apache2-data                           2.4.65-3                                 all          Apache HTTP Server (common files)
+ii  apache2-utils                          2.4.65-3+b1                              amd64        Apache HTTP Server (utility programs for web servers)
+
+=== CRONJOBBS ===
+-rw-r--r-- 1 root root 1.1K Jun 13 10:30 /etc/crontab
+
+/etc/cron.d:
+total 36K
+drwxr-xr-x   2 root root 4.0K Oct 23 10:27 .
+drwxr-xr-x 181 root root  12K Dec  9 09:06 ..
+-rw-r--r--   1 root root  188 Jul 30 21:39 e2scrub_all
+-rw-r--r--   1 root root  607 Jun  3  2025 john
+-rw-r--r--   1 root root  712 Dec  4  2024 php
+-rw-r--r--   1 root root  102 Jun 13 10:30 .placeholder
+-rw-r--r--   1 root root  400 Jan 15  2024 sysstat
+
+/etc/cron.daily:
+total 48K
+drwxr-xr-x   2 root root 4.0K Oct 23 10:27 .
+drwxr-xr-x 181 root root  12K Dec  9 09:06 ..
+-rwxr-xr-x   1 root root  539 Jul 17 17:59 apache2
+-rwxr-xr-x   1 root root 1.5K Aug 18 03:33 apt-compat
+-rwxr-xr-x   1 root root  123 Jul 17 17:28 dpkg
+-rwxr-xr-x   1 root root  377 Jul 14  2024 logrotate
+-rwxr-xr-x   1 root root 1.4K May  2  2025 man-db
+-rw-r--r--   1 root root  102 Jun 13 10:30 .placeholder
+-rwxr-xr-x   1 root root  652 Dec  7  2020 plocate
+-rwxr-xr-x   1 root root  526 Jan 15  2024 sysstat
+
+/etc/cron.hourly:
+total 20K
+drwxr-xr-x   2 root root 4.0K Oct 23 10:27 .
+drwxr-xr-x 181 root root  12K Dec  9 09:06 ..
+-rw-r--r--   1 root root  102 Jun 13 10:30 .placeholder
+
+/etc/cron.monthly:
+total 20K
+drwxr-xr-x   2 root root 4.0K Oct 23 10:27 .
+drwxr-xr-x 181 root root  12K Dec  9 09:06 ..
+-rw-r--r--   1 root root  102 Jun 13 10:30 .placeholder
+
+/etc/cron.weekly:
+total 24K
+drwxr-xr-x   2 root root 4.0K Oct 23 10:27 .
+drwxr-xr-x 181 root root  12K Dec  9 09:06 ..
+-rwxr-xr-x   1 root root 1.1K May  2  2025 man-db
+-rw-r--r--   1 root root  102 Jun 13 10:30 .placeholder
+
+/etc/cron.yearly:
+total 20K
+drwxr-xr-x   2 root root 4.0K Oct 23 10:27 .
+drwxr-xr-x 181 root root  12K Dec  9 09:06 ..
+-rw-r--r--   1 root root  102 Jun 13 10:30 .placeholder
+
+=== LOKALA NÄTVERKSNAMN & DNS ===
+127.0.0.1	localhost
+127.0.1.1	kali
+
+# The following lines are desirable for IPv6 capable hosts
+::1     localhost ip6-localhost ip6-loopback
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+# Generated by NetworkManager
+search connect.tele2.se
+nameserver 8.8.8.8
+nameserver 8.8.4.4
+
+=== SLUT PÅ RECON ===
